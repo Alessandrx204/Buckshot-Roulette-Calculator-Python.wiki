@@ -41,12 +41,17 @@ It’s like Clippy had a goth phase and got really into Russian Roulette.
 
 Run the script and:
 	1.	You tell it how many blanks and fulls you loaded.
+
 	2.	It shows you your bullet lineup like: [X][X][X]...
-	3.	It does the math and screams:
-“You have a 66.6% chance to eat lead, my dude.”
+
+	3.	It does the math and screams: “You have a 66.6% chance to eat lead, my girl.”
+
 	4.	Then you fire shots (or drink soda? idk).
+
 	5.	You manually update whether it was a blank or full.
+
 	6.	It updates the bullet list, recalculates everything, and judges your luck.
+
 	7.	When there are no bullets left, it dies dramatically.
 
 Fun, right?
@@ -54,10 +59,15 @@ Fun, right?
 ⸻
 
 🔢 Code Details (For Nerds or Masochists)
-	•	Uses Fraction because decimals are lying snakes 🐍.
+
+	•	Uses Fraction because decimals are lying snakes 🐍(AKA i don't like them).
+
 	•	The visual [X] cartridge changes to [B] or [F] when only one type is left.
+
 	•	Updates with simple input prompts. Nothing fancy.
+
 	•	Entire thing lives inside a function called parte1() (Italian for “Part 1” because we’re fancy like that).
+
 	•	Contains random Japanese and emotionally unhinged commentary. Don’t ask why.
 
 ⸻
@@ -66,12 +76,16 @@ Fun, right?
 
 Someday, maybe:
 	•	Actual UI? GUI? IDK, something with buttons.
-	•	More game items (what items? no idea yet).
+
+	•	More game items (how? no idea yet).
+
 	•	Option to forget what kind of bullet you used (because chaos).
+
 	•	Cleaner variable names (yeah, right).
+
 	•	Multi-language support (I’m a nerd, remember?).
 
-But also… don’t hold your breath.
+                But also… don’t hold your breath.
 
 ⸻
 
@@ -85,12 +99,15 @@ But also… don’t hold your breath.
 🧋 Final Thoughts
 
 If this breaks your brain or your game night:
+
 	•	That’s valid.
+
 	•	It broke mine too.
 
 But if it made you laugh, think, or go “huh,” then it did its job.
 
-Buy me a coffee? Steam game? Or just scream into the void?
+Buy me a coffee? Steam game? [Wishlist](https://store.steampowered.com/wishlist/id/Alessia1504/?sort=discount) Or just scream into the void?
+
 👉 https://linktr.ee/kawaiifumiko002
 
 Love, chaos, and infinite [X]s to you.
@@ -104,3 +121,4 @@ Tschüssi & Ciao (･ω･)/
 [Code is stored here. It works. Sufficiently at least. Just don’t expect error handling or elegance.]
 
 ⸻
+this project wouldnt be possible without without [Elxes04](https://github.com/Elxes04) who endured my complaints about python and kept my adhd brin motiovated
